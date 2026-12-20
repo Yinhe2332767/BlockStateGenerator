@@ -1,3 +1,4 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)  
 # BlockStateGenerator
 Simple python script to generate blockState file for registering 6-facing-4-norm-type of blocks in a minecraft mod. 
 
